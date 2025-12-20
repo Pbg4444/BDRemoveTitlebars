@@ -1,7 +1,7 @@
 /**
  * @name RemoveTitlebar
  * @author Pbg4444
- * @description Forces fullscreen state by removes discords annoying titlebar.
+ * @description Forces fullscreen state by removing discords annoying titlebar.
  * @version 1
  */
 
